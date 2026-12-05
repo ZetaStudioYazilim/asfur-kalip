@@ -1,0 +1,473 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>AS-FE Otomotiv | Talaşlı İmalat, Kalıp ve Aparat, Kestel OSB Bursa</title>
+<meta name="description" content="AS-FE Otomotiv: otomotiv yan sanayi için torna, freze, tesviye; kalıp tasarımı ve yapımı, aparat, lazer kesim, tel erozyon, abkant, kaynak ve pres. Kestel / Bursa.">
+<meta name="theme-color" content="#1b1e22">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%231b1e22'/%3E%3Cpath d='M6 20h6v-8h8v4h6' stroke='%23e0a526' stroke-width='3' fill='none'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bai+Jamjuree:wght@400;500;600;700&family=Reddit+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#eef0ee; --paper:#f9faf8; --ink:#1b1e22; --muted:#5b6168; --line:rgb(27 30 34 / .14);
+  --steel:#9aa1a8; --steel-d:#6d747b; --oil:#e0a526; --oil-d:#b37f0c; --cut:#3a8f7c;
+  --sans:"Bai Jamjuree",system-ui,sans-serif; --mono:"Reddit Mono",ui-monospace,monospace;
+  --pad:clamp(16px,4vw,56px); --max:1220px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:400 17px/1.6 var(--sans);overflow-x:hidden;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+svg{display:block;max-width:100%}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 var(--pad)}
+.mono{font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase}
+:focus-visible{outline:2px solid var(--oil-d);outline-offset:3px}
+h1,h2,h3{line-height:1.05;letter-spacing:-.02em;font-weight:700}
+h2{font-size:clamp(30px,4.6vw,52px);margin:8px 0 18px}
+.lead{color:var(--muted);max-width:60ch}
+section{padding:clamp(64px,9vw,120px) 0;border-top:1px solid var(--line)}
+
+/* header */
+header{position:sticky;top:0;z-index:20;background:rgb(238 240 238 / .9);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;height:64px;gap:14px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:700;line-height:1.05}
+.brand svg{width:30px;height:30px;flex:none}
+.brand small{display:block;font:600 10px var(--mono);letter-spacing:.12em;color:var(--muted)}
+nav{display:flex;gap:24px;font-size:15px}
+nav a{text-decoration:none;color:var(--muted)}
+nav a:hover{color:var(--ink)}
+.right{display:flex;gap:10px;align-items:center}
+.lang{font:600 12px var(--mono);border:1px solid var(--line);background:none;border-radius:6px;height:34px;padding:0 10px;cursor:pointer;color:var(--ink)}
+.btn{display:inline-flex;align-items:center;gap:10px;height:48px;padding:0 22px;border-radius:6px;background:var(--ink);color:#fff;text-decoration:none;font:600 15px var(--sans);border:0;cursor:pointer;transition:background .25s,color .25s}
+.btn:hover{background:var(--oil);color:var(--ink)}
+.btn.ghost{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--ink)}
+.btn.ghost:hover{background:var(--ink);color:#fff}
+@media (max-width:860px){nav{display:none}}
+@media (max-width:420px){.bar .btn{display:none}}
+
+/* hero */
+.hero{padding:clamp(40px,7vw,90px) 0 clamp(56px,8vw,100px);border:0}
+.hero-grid{display:grid;grid-template-columns:1.05fr 1fr;gap:clamp(28px,5vw,72px);align-items:center}
+@media (max-width:900px){.hero-grid{grid-template-columns:1fr}}
+.hero h1{font-size:clamp(40px,7vw,86px);margin:14px 0 22px}
+.hero h1 em{font-style:normal;color:var(--oil-d)}
+.hero .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:28px}
+.tags span{font:500 13px var(--mono);border:1px solid var(--line);border-radius:4px;padding:4px 9px;color:var(--muted)}
+.lathe{background:var(--ink);border-radius:10px;padding:18px;color:#cfd3d6;position:relative}
+.lathe .hud{display:flex;justify-content:space-between;font:500 11px var(--mono);letter-spacing:.08em;color:#8c939a;margin-bottom:8px}
+.lathe .hud b{color:var(--oil);font-weight:600}
+.lathe svg{width:100%;height:auto}
+.chips{fill:var(--oil)}
+
+/* services */
+.svc{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:40px}
+@media (max-width:900px){.svc{grid-template-columns:1fr}}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:26px;display:flex;flex-direction:column;gap:12px}
+.card svg{width:56px;height:56px}
+.card h3{font-size:24px}
+.card ul{list-style:none;display:grid;gap:6px;margin-top:4px}
+.card li{display:flex;gap:10px;font-size:15px}
+.card li::before{content:"";width:10px;height:2px;background:var(--oil-d);margin-top:12px;flex:none}
+
+/* route builder */
+.route{background:var(--ink);color:#e6e8ea}
+.route .lead{color:#a3a9af}
+.route .mono{color:#8c939a}
+.rb{display:grid;grid-template-columns:1fr 1.1fr;gap:28px;margin-top:40px}
+@media (max-width:900px){.rb{grid-template-columns:1fr}}
+.presets{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 22px}
+.presets button,.ops button{font:500 14px var(--sans);color:#e6e8ea;background:#262a2f;border:1px solid #3a3f45;border-radius:6px;padding:9px 13px;cursor:pointer;transition:border-color .2s,background .2s}
+.presets button:hover,.ops button:hover{border-color:var(--oil)}
+.presets button{background:transparent}
+.ops{display:flex;flex-wrap:wrap;gap:8px}
+.ops button span{font:600 11px var(--mono);color:var(--oil);margin-right:6px}
+.sheet{background:#f4f1e6;color:var(--ink);border-radius:6px;padding:22px;font-family:var(--mono);font-size:14px;position:relative;min-height:340px;
+  background-image:repeating-linear-gradient(transparent 0 31px,rgb(27 30 34 / .08) 31px 32px)}
+.sheet header{all:unset;display:flex;justify-content:space-between;gap:10px;border-bottom:2px solid var(--ink);padding-bottom:10px;margin-bottom:8px;font-weight:600;font-size:12px;letter-spacing:.08em;text-transform:uppercase}
+.sheet ol{list-style:none;counter-reset:op}
+.sheet li{display:grid;grid-template-columns:52px 1fr auto;align-items:center;gap:10px;min-height:32px;counter-increment:op;animation:in .35s ease}
+.sheet li::before{content:"OP" counter(op) "0";font-weight:600;color:var(--oil-d)}
+.sheet li button{background:none;border:0;font:600 16px var(--mono);cursor:pointer;color:var(--muted);width:28px;height:28px;border-radius:4px}
+.sheet li button:hover{background:rgb(27 30 34 / .08);color:var(--ink)}
+.sheet .empty{color:var(--muted);padding:14px 0}
+.sheet .foot{display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;align-items:center;margin-top:18px;padding-top:12px;border-top:1px dashed rgb(27 30 34 / .3)}
+.sheet .btn{height:42px;font-size:14px}
+.stamp{position:absolute;right:18px;top:52px;transform:rotate(-8deg);border:2px solid var(--cut);color:var(--cut);font:600 11px var(--mono);letter-spacing:.1em;padding:4px 8px;border-radius:4px;opacity:0;transition:opacity .3s}
+.stamp.on{opacity:.85}
+@keyframes in{from{opacity:0;transform:translateX(-8px)}}
+
+/* process */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:40px;counter-reset:s}
+@media (max-width:900px){.steps{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.steps{grid-template-columns:1fr}}
+.step{padding:22px 22px 26px 0;border-top:2px solid var(--ink);counter-increment:s;margin-right:18px}
+.step::before{content:"0" counter(s);font:600 13px var(--mono);color:var(--oil-d);display:block;margin-bottom:12px}
+.step h3{font-size:21px;margin-bottom:8px}
+.step p{color:var(--muted);font-size:15.5px}
+
+/* why */
+.why{display:grid;grid-template-columns:1fr 1.3fr;gap:clamp(28px,5vw,72px)}
+@media (max-width:900px){.why{grid-template-columns:1fr}}
+.facts{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+@media (max-width:520px){.facts{grid-template-columns:1fr}}
+.facts div{background:var(--paper);padding:24px}
+.facts b{display:block;font-size:20px;margin-bottom:6px}
+.facts p{color:var(--muted);font-size:15px}
+.kv{display:grid;gap:0;margin-top:26px;border-top:1px solid var(--line)}
+.kv div{display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px solid var(--line);font-size:15px}
+.kv span{color:var(--muted)}
+
+/* contact */
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,5vw,64px)}
+@media (max-width:900px){.contact{grid-template-columns:1fr}}
+.info{list-style:none;display:grid;gap:0;margin-top:24px;border-top:1px solid var(--line)}
+.info li{display:grid;grid-template-columns:96px 1fr;gap:12px;padding:14px 0;border-bottom:1px solid var(--line);align-items:baseline}
+.info .mono{color:var(--muted)}
+.info a{text-decoration:none;font-weight:600;overflow-wrap:anywhere}
+.info a:hover{color:var(--oil-d)}
+form{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:clamp(18px,3vw,30px);display:grid;gap:14px}
+label{display:grid;gap:6px;font-size:14px;font-weight:600}
+input,textarea{font:400 16px var(--sans);padding:12px 14px;border:1px solid var(--line);border-radius:6px;background:#fff;color:var(--ink);width:100%}
+textarea{min-height:140px;resize:vertical}
+input:focus,textarea:focus{outline:2px solid var(--oil);outline-offset:0;border-color:transparent}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media (max-width:520px){.row{grid-template-columns:1fr}}
+.note{font-size:13px;color:var(--muted)}
+
+footer{background:var(--ink);color:#9da3a9;padding:48px 0 90px}
+footer .big{font-size:clamp(44px,11vw,150px);font-weight:700;letter-spacing:-.04em;line-height:.9;color:#eef0ee;margin-bottom:30px}
+footer .big em{font-style:normal;color:var(--oil)}
+footer .meta{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;font-size:14px}
+
+.demo{position:fixed;right:12px;bottom:12px;z-index:50;font:600 11px var(--mono);letter-spacing:.08em;text-transform:uppercase;background:var(--oil);color:var(--ink);padding:7px 10px;border-radius:4px;text-decoration:none;box-shadow:0 4px 14px rgb(0 0 0 / .2)}
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .reveal{opacity:1;transform:none;transition:none}
+  .sheet li{animation:none}
+  *{transition-duration:0s!important}
+}
+</style>
+</head>
+<body>
+<a class="demo" href="#iletisim" title="Bu sayfa tanıtım amaçlı bir tasarım önerisidir">Tasarım önerisi</a>
+
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="#top" aria-label="AS-FE Otomotiv, sayfa başı">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="5" fill="#1b1e22"/><path d="M5 21h6v-9h9v4h7" stroke="#e0a526" stroke-width="3" fill="none"/></svg>
+      <span>AS-FE Otomotiv<small>TALAŞLI İMALAT · KALIP</small></span>
+    </a>
+    <nav aria-label="Ana menü">
+      <a href="#hizmetler">Hizmetler</a><a href="#rota">Operasyon rotası</a><a href="#surec">Süreç</a><a href="#neden">Neden AS-FE</a><a href="#iletisim">İletişim</a>
+    </nav>
+    <div class="right">
+      <button class="lang" id="lang" type="button" aria-label="Switch to English">EN</button>
+      <a class="btn" href="#iletisim" data-i18n="cta1">Teklif isteyin</a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="mono" data-i18n="kicker">Kestel OSB · Bursa · 2012'den beri</p>
+      <h1 data-i18n="h1" data-html>Çizimdeki ölçü, <em>tezgâhtan</em> aynen çıksın.</h1>
+      <p class="lead" data-i18n="lead">Otomotiv yan sanayi için torna, freze ve tesviye; kalıp tasarımı ve yapımı, aparat imalatı. Lazer kesimden kaliteli sevkiyata kadar parçanızı tek çatı altında işliyoruz.</p>
+      <div class="cta">
+        <a class="btn" href="#iletisim" data-i18n="cta2">Çizim gönderin</a>
+        <a class="btn ghost" href="#rota" data-i18n="cta3">Rotanızı çıkarın</a>
+      </div>
+      <div class="tags"><span>Torna</span><span>Freze</span><span>Tesviye</span><span>Tel erozyon</span><span>Lazer kesim</span><span>CNC abkant</span><span>Kaynak</span><span>Pres</span></div>
+    </div>
+    <div class="lathe" aria-label="Torna tezgâhında dönen bir mil parçasının kademeli işlenmesini gösteren çizim" role="img">
+      <div class="hud"><span>OP <b id="opNo">10</b> · <span id="opName">KABA TORNA</span></span><span>Ø <b id="dia">40.00</b> mm</span></div>
+      <svg viewBox="0 0 520 300" aria-hidden="true">
+        <defs>
+          <linearGradient id="bar" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6d747b"/><stop offset=".35" stop-color="#d9dde0"/><stop offset=".55" stop-color="#aab1b7"/><stop offset="1" stop-color="#4c5258"/></linearGradient>
+          <pattern id="spin" width="14" height="300" patternUnits="userSpaceOnUse"><rect width="14" height="300" fill="url(#bar)"/><rect width="2" height="300" fill="#fff" opacity=".12"/></pattern>
+          <clipPath id="partClip"><path id="partPath" d="M90 90h400v120H90z"/></clipPath>
+        </defs>
+        <!-- chuck -->
+        <rect x="20" y="60" width="62" height="180" rx="6" fill="#30353b"/>
+        <rect x="70" y="80" width="22" height="40" fill="#454b52"/><rect x="70" y="180" width="22" height="40" fill="#454b52"/>
+        <!-- stock ghost -->
+        <rect x="90" y="90" width="400" height="120" fill="none" stroke="#454b52" stroke-dasharray="4 4"/>
+        <!-- part -->
+        <g clip-path="url(#partClip)"><rect id="spinRect" x="90" y="80" width="420" height="140" fill="url(#spin)"/></g>
+        <line x1="80" y1="150" x2="500" y2="150" stroke="#e0a526" stroke-width="1" stroke-dasharray="10 4 2 4" opacity=".6"/>
+        <!-- tool -->
+        <g id="tool"><path d="M0 0l-10 -14h-6v-60h32v60h-6z" fill="#e0a526"/><path d="M0 0l-10-14h20z" fill="#fff" opacity=".7"/></g>
+        <g class="chips" id="chips"></g>
+        <!-- dims -->
+        <g font-family="Reddit Mono,monospace" font-size="11" fill="#8c939a">
+          <text x="90" y="262">0</text><text x="460" y="262">L 400</text>
+          <line x1="90" y1="250" x2="490" y2="250" stroke="#454b52"/>
+        </g>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<section id="hizmetler">
+  <div class="wrap">
+    <p class="mono">Hizmetler</p>
+    <h2>Üç iş kolu, tek tezgâh disiplini.</h2>
+    <p class="lead">2012'de otomotiv sektörüne talaşlı imalat hizmeti vermek için kurulduk. Bugün yarı mamulden bitmiş parçaya, kalıptan montaj aparatına kadar üretim yapıyoruz.</p>
+    <div class="svc">
+      <article class="card reveal">
+        <svg viewBox="0 0 56 56" aria-hidden="true"><rect x="4" y="18" width="12" height="20" fill="#1b1e22"/><path d="M16 22h14v-4h22v20H30v-4H16z" fill="#9aa1a8"/><path d="M34 6l-4 10h8z" fill="#e0a526"/></svg>
+        <h3>Talaşlı imalat</h3>
+        <p class="lead">Müşteri çizimine göre otomotiv yan sanayi parçaları; tekil numuneden seriye.</p>
+        <ul><li>Torna</li><li>Freze</li><li>Tesviye</li><li>Yarı mamul ve nihai ürün</li></ul>
+      </article>
+      <article class="card reveal">
+        <svg viewBox="0 0 56 56" aria-hidden="true"><rect x="6" y="6" width="44" height="16" fill="#1b1e22"/><rect x="6" y="34" width="44" height="16" fill="#1b1e22"/><path d="M18 22h20v6H18zM18 28h20v6H18z" fill="#9aa1a8"/><rect x="14" y="26" width="28" height="4" fill="#e0a526"/></svg>
+        <h3>Kalıp ve aparat</h3>
+        <p class="lead">Kalıbı çizimden çıkarıyor, işliyor ve devreye alıyoruz; üretim hattınız için aparat yapıyoruz.</p>
+        <ul><li>Kalıp tasarımı</li><li>Kalıp yapımı ve işleme</li><li>Aparat yapımı</li><li>Tel erozyon</li></ul>
+      </article>
+      <article class="card reveal">
+        <svg viewBox="0 0 56 56" aria-hidden="true"><path d="M6 40l16-20h28" stroke="#1b1e22" stroke-width="6" fill="none"/><path d="M28 4v14" stroke="#e0a526" stroke-width="3"/><circle cx="28" cy="20" r="3" fill="#e0a526"/><path d="M6 48h44" stroke="#9aa1a8" stroke-width="4"/></svg>
+        <h3>Sac ve birleştirme</h3>
+        <p class="lead">Otomat ve birleştirme ürünleri için kesim, büküm, kaynak ve pres operasyonları.</p>
+        <ul><li>Lazer kesim</li><li>CNC abkant</li><li>Kaynak</li><li>Pres</li></ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="route" id="rota">
+  <div class="wrap">
+    <p class="mono">Operasyon rotası</p>
+    <h2>Parçanızın rotasını birlikte çıkaralım.</h2>
+    <p class="lead">Parçanızın geçmesi gereken operasyonları sırayla seçin; rota kartı oluşsun. Kartı tek tıkla teklif formuna aktarın, biz de çizimle birlikte değerlendirelim.</p>
+    <div class="rb">
+      <div>
+        <p class="mono">Hazır örnek</p>
+        <div class="presets" id="presets">
+          <button type="button" data-p="sac">Sac braket</button>
+          <button type="button" data-p="mil">Torna mili</button>
+          <button type="button" data-p="kalip">Kalıp</button>
+          <button type="button" data-p="aparat">Kontrol aparatı</button>
+        </div>
+        <p class="mono">Operasyon ekle</p>
+        <div class="ops" id="ops"></div>
+      </div>
+      <div class="sheet" aria-live="polite">
+        <header><span>Rota kartı · AS-FE</span><span id="opCount">0 op.</span></header>
+        <span class="stamp" id="stamp">FORMA AKTARILDI</span>
+        <ol id="list"></ol>
+        <p class="empty" id="empty">Henüz operasyon yok. Soldan seçin.</p>
+        <div class="foot">
+          <button class="btn ghost" type="button" id="clear">Temizle</button>
+          <button class="btn" type="button" id="send">Forma aktar →</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="surec">
+  <div class="wrap">
+    <p class="mono">Süreç</p>
+    <h2>Çizimden sevkiyata dört adım.</h2>
+    <div class="steps">
+      <div class="step reveal"><h3>Çizim ve teklif</h3><p>Teknik resmi ve adetleri inceliyor, operasyon rotasını ve teslim süresini netleştiriyoruz.</p></div>
+      <div class="step reveal"><h3>Planlama</h3><p>Malzeme, tezgâh ve gerekiyorsa kalıp ya da aparat ihtiyacını planlıyoruz.</p></div>
+      <div class="step reveal"><h3>Üretim</h3><p>Kesim, işleme, büküm ve kaynak operasyonları rota sırasıyla ilerliyor.</p></div>
+      <div class="step reveal"><h3>Kontrol ve teslim</h3><p>Ölçüleri kontrol edip parçayı zamanında, eksiksiz teslim ediyoruz.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="neden">
+  <div class="wrap why">
+    <div>
+      <p class="mono">Neden AS-FE</p>
+      <h2>Bir defada doğru parça.</h2>
+      <p class="lead">Kalite politikamızın özü bu: müşterinin isteğini tam anlamak, hatasız ve hızlı çalışmak, sürekli gelişmek. Değişen teknolojiyi takip edip yatırımlarımızı ihtiyaca göre yönlendiriyoruz.</p>
+      <div class="kv">
+        <div><span>Kuruluş</span><b>4 Haziran 2012</b></div>
+        <div><span>Kalite sistemi</span><b>ISO 9001:2015 esaslı</b></div>
+        <div><span>Ana sektör</span><b>Otomotiv yan sanayi</b></div>
+      </div>
+    </div>
+    <div class="facts">
+      <div class="reveal"><b>Teknoloji</b><p>Yeni yazılım, donanım ve üretim yöntemlerini yakından izliyor, yatırımı ihtiyaca göre yapıyoruz.</p></div>
+      <div class="reveal"><b>Kalite</b><p>Yarı mamul ya da nihai ürün; her parçada aynı ölçü disiplini.</p></div>
+      <div class="reveal"><b>Zaman</b><p>İşi önceden planlıyor, söz verdiğimiz tarihte teslim ediyoruz.</p></div>
+      <div class="reveal"><b>Güven</b><p>Rekabetçi fiyat, hızlı dönüş ve sürekli iş ortaklığı.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="iletisim">
+  <div class="wrap contact">
+    <div>
+      <p class="mono" data-i18n="ck">İletişim</p>
+      <h2 data-i18n="ch">Çiziminizi gönderin, rotayı birlikte çıkaralım.</h2>
+      <p class="lead" data-i18n="cl">Teklif için teknik resim, malzeme ve yıllık adet bilgisi yeterli. Çizim dosyasını e-postaya ekleyebilirsiniz.</p>
+      <ul class="info">
+        <li><span class="mono" data-i18n="lp">Telefon</span><a href="tel:+902245039100">0224 503 91 00</a></li>
+        <li><span class="mono" data-i18n="lm">Mobil</span><span><a href="tel:+905426976496">0542 697 64 96</a> · <a href="tel:+905336868575">0533 686 85 75</a></span></li>
+        <li><span class="mono" data-i18n="le">E-posta</span><a href="mailto:info@asfe.com.tr">info@asfe.com.tr</a></li>
+        <li><span class="mono" data-i18n="la">Adres</span><a href="https://www.google.com/maps/search/?api=1&amp;query=Ahmet+Vefik+Pa%C5%9Fa+OSB+Kayasan+Sokak+No+6+Kestel+Bursa" target="_blank" rel="noopener">Ahmet Vefik Paşa OSB Mah., Kayasan Sk. No:6, Kestel / Bursa</a></li>
+      </ul>
+    </div>
+    <form id="form" novalidate>
+      <div class="row">
+        <label><span data-i18n="fn">Ad soyad</span><input name="ad" autocomplete="name" required></label>
+        <label><span data-i18n="fc">Firma</span><input name="firma" autocomplete="organization"></label>
+      </div>
+      <div class="row">
+        <label><span data-i18n="fp">Telefon</span><input name="tel" type="tel" autocomplete="tel"></label>
+        <label><span data-i18n="fq">Adet / yıl</span><input name="adet" inputmode="numeric"></label>
+      </div>
+      <label><span data-i18n="fr">Operasyon rotası</span><input name="rota" id="formRota" placeholder="Örn. Lazer kesim → CNC abkant → Kaynak"></label>
+      <label><span data-i18n="fm">Mesaj</span><textarea name="mesaj" data-i18n-ph="fmp" placeholder="Parça, malzeme, tolerans, termin…"></textarea></label>
+      <button class="btn" type="submit" data-i18n="fs">E-posta ile gönder</button>
+      <p class="note" data-i18n="fnote">Form e-posta uygulamanızı açar; çizim dosyanızı oraya ekleyebilirsiniz.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p class="big">Ölçüsünde<br><em>işlenmiş.</em></p>
+    <div class="meta">
+      <span>AS-FE Otomotiv San. ve Tic. Ltd. Şti. · Kestel / Bursa</span>
+      <span>Talaşlı imalat · Kalıp · Aparat</span>
+      <span>© 2026 · Tasarım önerisi</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(() => {
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const $ = s => document.querySelector(s);
+
+  /* ---------- hero lathe: stepped shaft cut pass by pass ---------- */
+  // profile: [xStart, xEnd, radius]; stock radius 60 (Ø120 drawn = Ø40 mm)
+  const PASSES = [
+    {name:'KABA TORNA', seg:[[90,490,60]]},
+    {name:'KABA TORNA', seg:[[90,200,60],[200,490,46]]},
+    {name:'KADEME',     seg:[[90,200,60],[200,360,46],[360,490,34]]},
+    {name:'KADEME',     seg:[[90,150,60],[150,200,52],[200,360,46],[360,440,34],[440,490,26]]},
+    {name:'FİNİŞ',      seg:[[90,150,60],[150,200,52],[200,360,44],[360,440,32],[440,490,24]]}
+  ];
+  const path = $('#partPath'), tool = $('#tool'), chips = $('#chips'), spin = $('#spinRect');
+  const toD = seg => { let d = `M${seg[0][0]} ${150-seg[0][2]}`; seg.forEach(([a,b,r]) => d += `L${a} ${150-r}L${b} ${150-r}`);
+    const back = [...seg].reverse(); back.forEach(([a,b,r]) => d += `L${b} ${150+r}L${a} ${150+r}`); return d + 'Z'; };
+  const mm = r => (r/60*40).toFixed(2);
+  let pi = 0;
+  function show(i){
+    const p = PASSES[i], last = p.seg[p.seg.length-1];
+    path.setAttribute('d', toD(p.seg));
+    $('#opNo').textContent = (i+1)*10; $('#opName').textContent = p.name; $('#dia').textContent = mm(last[2]);
+    return last;
+  }
+  if (reduce){ const l = show(PASSES.length-1); tool.setAttribute('transform', `translate(${l[1]-20} ${150-l[2]})`); }
+  else {
+    let off = 0, t0 = performance.now(), x = 490;
+    const frame = now => {
+      off = (off + 1.8) % 14; spin.setAttribute('x', 76 + off);
+      const p = PASSES[pi], last = p.seg[p.seg.length-1], el = (now - t0) / 1600;
+      x = 490 - Math.min(el,1) * 390;
+      const seg = p.seg.find(s => x >= s[0] && x <= s[1]) || last;
+      tool.setAttribute('transform', `translate(${x} ${150-seg[2]})`);
+      if (Math.random() < .5 && el < 1){
+        const c = document.createElementNS('http://www.w3.org/2000/svg','circle');
+        c.setAttribute('cx', x + 4); c.setAttribute('cy', 150-seg[2]-4); c.setAttribute('r', 1.2 + Math.random()*1.6);
+        c.dataset.vx = 1 + Math.random()*2.5; c.dataset.vy = -1.5 - Math.random()*2; chips.appendChild(c);
+      }
+      [...chips.children].forEach(c => {
+        const vy = +c.dataset.vy + .18; c.dataset.vy = vy;
+        c.setAttribute('cx', +c.getAttribute('cx') + +c.dataset.vx); c.setAttribute('cy', +c.getAttribute('cy') + vy);
+        if (+c.getAttribute('cy') > 300) c.remove();
+      });
+      if (el > 1.6){ pi = (pi + 1) % PASSES.length; show(pi); t0 = now; }
+      requestAnimationFrame(frame);
+    };
+    show(0); requestAnimationFrame(frame);
+  }
+
+  /* ---------- route card builder ---------- */
+  const OPS = ['Lazer kesim','CNC abkant','Pres','Kaynak','Torna','Freze','Tesviye','Tel erozyon','Kalıp tasarımı','Kalıp işleme','Aparat yapımı','Kalite kontrol'];
+  const PRE = {
+    sac:['Lazer kesim','CNC abkant','Kaynak','Kalite kontrol'],
+    mil:['Torna','Freze','Tesviye','Kalite kontrol'],
+    kalip:['Kalıp tasarımı','Freze','Tel erozyon','Kalıp işleme','Tesviye','Kalite kontrol'],
+    aparat:['Aparat yapımı','Lazer kesim','Freze','Kaynak','Kalite kontrol']
+  };
+  let route = [];
+  const list = $('#list'), ops = $('#ops');
+  OPS.forEach((o,i) => { const b = document.createElement('button'); b.type = 'button';
+    b.innerHTML = `<span>+</span>${o}`; b.setAttribute('aria-label', o + ' operasyonunu rotaya ekle');
+    b.onclick = () => { if (route.length < 10){ route.push(o); draw(); } }; ops.appendChild(b); });
+  document.querySelectorAll('#presets button').forEach(b => b.onclick = () => { route = [...PRE[b.dataset.p]]; draw(); });
+  $('#clear').onclick = () => { route = []; draw(); };
+  function draw(){
+    list.innerHTML = '';
+    route.forEach((o,i) => { const li = document.createElement('li');
+      li.innerHTML = `<span>${o}</span><button type="button" aria-label="${o} operasyonunu çıkar">×</button>`;
+      li.querySelector('button').onclick = () => { route.splice(i,1); draw(); }; list.appendChild(li); });
+    $('#empty').hidden = route.length > 0; $('#opCount').textContent = route.length + ' op.';
+    $('#stamp').classList.remove('on');
+  }
+  $('#send').onclick = () => {
+    if (!route.length) return;
+    $('#formRota').value = route.join(' → ');
+    $('#stamp').classList.add('on');
+    document.getElementById('iletisim').scrollIntoView({behavior: reduce ? 'auto' : 'smooth'});
+  };
+  draw();
+
+  /* ---------- mailto form ---------- */
+  $('#form').addEventListener('submit', e => {
+    e.preventDefault();
+    const f = new FormData(e.target), g = k => (f.get(k) || '').toString().trim();
+    const subject = `Teklif talebi${g('firma') ? ' – ' + g('firma') : ''}`;
+    const body = [`Ad soyad: ${g('ad')}`, `Firma: ${g('firma')}`, `Telefon: ${g('tel')}`, `Adet / yıl: ${g('adet')}`,
+      `Operasyon rotası: ${g('rota')}`, '', g('mesaj'), '', '(Çizim dosyasını bu e-postaya ekleyebilirsiniz.)'].join('\n');
+    location.href = `mailto:info@asfe.com.tr?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+  });
+
+  /* ---------- TR / EN (hero + contact) ---------- */
+  const EN = {cta1:'Request a quote', kicker:'Kestel OSB · Bursa · since 2012', h1:'The size on the drawing, <em>exactly</em> off the machine.',
+    lead:'Turning, milling and bench finishing for the automotive supply industry; die design and manufacturing, fixtures. From laser cutting to inspected delivery, under one roof.',
+    cta2:'Send a drawing', cta3:'Build your route', ck:'Contact', ch:'Send your drawing, we will plan the route together.',
+    cl:'For a quote, a technical drawing, material and annual quantity are enough. Attach the drawing to the e-mail.',
+    lp:'Phone', lm:'Mobile', le:'E-mail', la:'Address', fn:'Name', fc:'Company', fp:'Phone', fq:'Qty / year', fr:'Operation route', fm:'Message',
+    fs:'Send by e-mail', fnote:'The form opens your e-mail app; you can attach your drawing there.', fmp:'Part, material, tolerance, deadline…'};
+  const TR = {};
+  document.querySelectorAll('[data-i18n]').forEach(el => TR[el.dataset.i18n] = el.innerHTML);
+  TR.fmp = document.querySelector('[data-i18n-ph]').placeholder;
+  let lang = 'tr';
+  $('#lang').onclick = () => {
+    lang = lang === 'tr' ? 'en' : 'tr'; const D = lang === 'en' ? EN : TR;
+    document.documentElement.lang = lang;
+    document.querySelectorAll('[data-i18n]').forEach(el => el.innerHTML = D[el.dataset.i18n]);
+    document.querySelector('[data-i18n-ph]').placeholder = D.fmp;
+    $('#lang').textContent = lang === 'en' ? 'TR' : 'EN';
+    $('#lang').setAttribute('aria-label', lang === 'en' ? 'Türkçeye geç' : 'Switch to English');
+  };
+
+  /* ---------- reveal ---------- */
+  if (!reduce && 'IntersectionObserver' in window){
+    const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } }), {threshold:.15});
+    document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+  } else document.querySelectorAll('.reveal').forEach(el => el.classList.add('in'));
+})();
+</script>
+</body>
+</html>
